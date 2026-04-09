@@ -4,10 +4,10 @@
 
 I'm highly motivated and eager to learn new aspects of information technology, with a particular interest in software development using C#.  
 My technical school background provides a solid base, and I'm actively expanding my knowledge through my current studies.
-- 📕 Currently learning: ASP.NET Core, ASP.NET Core MVC 
+- 📕 Currently learning: Blazor 
 - 😉 I like: playing chess, football and reading books
 - 💡 Interested in cryptocurrencies and the potential of play-to-earn games
-- 🙋‍♂️ I am looking to collaborate on fun and challenging personal projects or open source projects
+- 🙋‍♂️ I am looking to collaborate on fun and challenging projects
 
 ## 🧰 Tech Stack
 <div align="center">
