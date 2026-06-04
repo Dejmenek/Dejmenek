@@ -1,4 +1,4 @@
-<img width="1579" alt="Hi! I'm Damian. Aspiring Software Developer Turning Ideas into Code" src="https://github.com/Dejmenek/Dejmenek/assets/83865666/ba367b72-ce1c-4787-9af8-30fc1e0843e5">
+<img width="1579" alt="Hi! I'm Damian. Aspiring Software Developer Turning Ideas into Code" src="https://github.com/user-attachments/assets/1e45da81-4994-4535-b0a2-b7e3a39248c2" />
 
 ## 👨‍💻 About Me
 
