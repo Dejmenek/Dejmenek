@@ -1,58 +1,27 @@
-<img width="1579" alt="Hi! I'm Damian. Aspiring Software Developer Turning Ideas into Code" src="https://github.com/user-attachments/assets/1e45da81-4994-4535-b0a2-b7e3a39248c2" />
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="Hi! I&#x27;m Damian. C# / .NET Developer" src="assets/banner-light.svg" width="830"></picture></p>
 
-## 👨‍💻 About Me
+<p><a href="https://damiansempski.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img alt="damiansempski.tech" src="assets/link-portfolio-light.svg" width="203"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/damian-sempski-48708a254"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img alt="LinkedIn" src="assets/link-linkedin-light.svg" width="119"></picture></a>&nbsp;<a href="https://dev.to/dejmenek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-devto-dark.svg"><img alt="dev.to" src="assets/link-devto-light.svg" width="104"></picture></a>&nbsp;<a href="https://x.com/DSempski"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img alt="X @DSempski" src="assets/link-x-light.svg" width="155"></picture></a></p>
 
-I'm highly motivated and eager to learn new aspects of information technology, with a particular interest in software development using C#.  
-My technical school background provides a solid base, and I'm actively expanding my knowledge through my current studies.
-- 📕 Currently learning: Blazor 
-- 😉 I like: playing chess, football and reading books
-- 💡 Interested in cryptocurrencies and the potential of play-to-earn games
-- 🙋‍♂️ I am looking to collaborate on fun and challenging projects
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-opensource-dark.svg"><img alt="Open source" src="assets/h-opensource-light.svg" width="830"></picture></p>
 
-## 🧰 Tech Stack
-<div align="center">
-  
-### **Languages & Frameworks**
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js" />
-</div>
+<p><a href="https://github.com/the-csharp-academy/TCSA.V2026/pulls?q=is%3Apr+author%3ADejmenek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-tcsa-dark.svg"><img alt="The C# Academy · TCSA.V2026: Pull requests to The C# Academy&#x27;s open-source project." src="assets/oss-tcsa-light.svg" width="830"></picture></a></p>
 
-### **Testing**
-<div align="center">
-  <img width="48" height="48" alt="nsubstitute" src="https://github.com/user-attachments/assets/6e89be17-efb5-4b11-8ccd-db2326e13cee" />
-  <img width="49" height="49" alt="xUnit" src="https://github.com/user-attachments/assets/8b006b96-898f-4bab-851b-d4ef1525dfcb" />
-</div>
+<p><a href="https://github.com/microsoft/edge-ai/pull/198"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-edgeai-dark.svg"><img alt="microsoft/edge-ai: Docs fix: replaced Azure DevOps references with GitHub equivalents in the contributing guide." src="assets/oss-edgeai-light.svg" width="830"></picture></a></p>
 
-### **Tools**
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=git,postman,docker" />
-</div>
+<p><a href="https://github.com/search?q=is%3Apr+reviewed-by%3ADejmenek+-author%3ADejmenek+org%3Athe-csharp-academy&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-reviews-dark.svg"><img alt="Code reviews: Reviewed other students&#x27; projects in The C# Academy&#x27;s code review repositories." src="assets/oss-reviews-light.svg" width="830"></picture></a></p>
 
-### **IDEs & Text Editors**
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=visualstudio,vscode" />
-</div>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sub-reviewed-dark.svg"><img alt="Projects I have reviewed" src="assets/sub-reviewed-light.svg" width="830"></picture></p>
 
-### **Databases**
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=postgres" />
-  <img src="https://github.com/Dejmenek/Dejmenek/assets/83865666/5d1e7472-9de9-4817-be5e-7a9714f8930c" />
-</div>
+<p><a href="https://github.com/the-csharp-academy/CodeReviews.Console.UnitTests/pulls?q=is%3Apr+reviewed-by%3ADejmenek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rv-unittests-dark.svg"><img alt="UnitTests" src="assets/rv-unittests-light.svg" width="122"></picture></a>&nbsp;<a href="https://github.com/the-csharp-academy/CodeReviews.Console.DocumentProcessor/pulls?q=is%3Apr+reviewed-by%3ADejmenek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rv-documentprocessor-dark.svg"><img alt="DocumentProcessor" src="assets/rv-documentprocessor-light.svg" width="188"></picture></a>&nbsp;<a href="https://github.com/the-csharp-academy/CodeReviews.Console.EcommerceApi/pulls?q=is%3Apr+reviewed-by%3ADejmenek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rv-ecommerceapi-dark.svg"><img alt="ECommerceAPI" src="assets/rv-ecommerceapi-light.svg" width="157"></picture></a>&nbsp;<a href="https://github.com/the-csharp-academy/CodeReviews.Console.Flashcards/pulls?q=is%3Apr+reviewed-by%3ADejmenek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rv-flashcards-dark.svg"><img alt="Flashcards" src="assets/rv-flashcards-light.svg" width="130"></picture></a>&nbsp;<a href="https://github.com/the-csharp-academy/CodeReviews.Console.Drinks/pulls?q=is%3Apr+reviewed-by%3ADejmenek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rv-drinks-dark.svg"><img alt="Drinks" src="assets/rv-drinks-light.svg" width="100"></picture></a>&nbsp;<a href="https://github.com/the-csharp-academy/CodeReviews.Console.CodingTracker/pulls?q=is%3Apr+reviewed-by%3ADejmenek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rv-codingtracker-dark.svg"><img alt="CodingTracker" src="assets/rv-codingtracker-light.svg" width="154"></picture></a>&nbsp;<a href="https://github.com/the-csharp-academy/CodeReviews.Console.MathGame/pulls?q=is%3Apr+reviewed-by%3ADejmenek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rv-mathgame-dark.svg"><img alt="MathGame" src="assets/rv-mathgame-light.svg" width="129"></picture></a></p>
 
-### **OS**
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,windows" />
-</div>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img alt="Tech stack" src="assets/h-stack-light.svg" width="830"></picture></p>
 
-</div>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="Tech stack" src="assets/stack-light.svg" width="830"></picture></p>
 
-## 🔨 Contributed To
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-github-dark.svg"><img alt="GitHub" src="assets/h-github-light.svg" width="830"></picture></p>
 
-[<img src="https://github.com/user-attachments/assets/069df91f-e41a-449a-bc92-77904e7b2340" height="50px">](https://github.com/TheCSharpAcademy/TCSA.V2026/pulls?q=is%3Apr+author%3ADejmenek+is%3Aclosed)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="GitHub stats" src="assets/stats-light.svg" width="830"></picture></p>
 
-## ⚙️GitHub Analytics
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Top languages" src="assets/languages-light.svg" width="830"></picture></p>
 
-<p>
-<img height="150em" src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=Dejmenek&langs_count=6&layout=compact" align = "center"/>&nbsp;
-<img height="150em" src="https://github-readme-stats-extended.vercel.app/api?username=Dejmenek&show_icons=true&theme=tokyonight&count_private=true&hide=issues" align = "center"/>
-</p>
+<sub>The images above are generated by <a href="scripts/generate.py">scripts/generate.py</a> from <a href="config.json">config.json</a> and redrawn every night by a GitHub Action.</sub>

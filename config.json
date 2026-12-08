@@ -1,0 +1,70 @@
+{
+  "login": "Dejmenek",
+  "greeting": "Hi! I'm Damian.",
+  "role": "C# / .NET Developer",
+  "pitch": "Focused on building scalable backend systems and practical web applications.",
+  "info_cards": [
+    { "icon": "check", "title": "Currently available", "sub": "Starting immediately" },
+    { "icon": "book", "title": "Currently learning", "sub": "Blazor" }
+  ],
+  "links": [
+    { "slug": "portfolio", "label": "damiansempski.tech", "url": "https://damiansempski.tech", "color": "blue" },
+    { "slug": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/damian-sempski-48708a254", "color": "lilac" },
+    { "slug": "devto", "label": "dev.to", "url": "https://dev.to/dejmenek", "color": "mint" },
+    { "slug": "x", "label": "X @DSempski", "url": "https://x.com/DSempski", "color": "peach" }
+  ],
+  "exclude_languages": ["PHP"],
+  "stack": [
+    { "group": "Backend", "color": "blue", "items": ["C#", ".NET 8/9/10", "ASP.NET Core", "Entity Framework Core", "REST APIs", "SignalR", "GraphQL"] },
+    { "group": "Frontend", "color": "peach", "items": ["Blazor", "Angular", "HTML", "CSS", "JavaScript"] },
+    { "group": "Database", "color": "mint", "items": ["SQL Server"] },
+    { "group": "Testing", "color": "lilac", "items": ["xUnit", "NSubstitute", "TestContainers", "Playwright"] },
+    { "group": "AI Tools", "color": "blue", "items": ["Claude Code", "Cursor"] },
+    { "group": "DevOps & Cloud", "color": "peach", "items": ["GitHub Actions", "Azure"] },
+    { "group": "Tools", "color": "mint", "items": ["Git", "Docker", "Postman", "Visual Studio"] },
+    { "group": "OS", "color": "peach", "items": ["Windows", "Linux"] }
+  ],
+  "open_source": [
+    {
+      "id": "tcsa",
+      "monogram": "C#",
+      "color": "blue",
+      "title": "The C# Academy · TCSA.V2026",
+      "text": "Pull requests to The C# Academy's open-source project.",
+      "url": "https://github.com/the-csharp-academy/TCSA.V2026/pulls?q=is%3Apr+author%3ADejmenek",
+      "count_query": "is:pr author:Dejmenek repo:the-csharp-academy/TCSA.V2026",
+      "count_label": "PRs",
+      "fallback_pill": "PRs"
+    },
+    {
+      "id": "edgeai",
+      "monogram": "EA",
+      "color": "peach",
+      "title": "microsoft/edge-ai",
+      "text": "Docs fix: replaced Azure DevOps references with GitHub equivalents in the contributing guide.",
+      "url": "https://github.com/microsoft/edge-ai/pull/198",
+      "pill": "PR #198"
+    },
+    {
+      "id": "reviews",
+      "monogram": "CR",
+      "color": "mint",
+      "title": "Code reviews",
+      "text": "Reviewed other students' projects in The C# Academy's code review repositories.",
+      "url": "https://github.com/search?q=is%3Apr+reviewed-by%3ADejmenek+-author%3ADejmenek+org%3Athe-csharp-academy&type=pullrequests",
+      "count_query": "is:pr reviewed-by:Dejmenek -author:Dejmenek org:the-csharp-academy",
+      "count_label": "PRs reviewed",
+      "fallback_pill": "PRs reviewed"
+    }
+  ],
+  "reviewed_repos": [
+    { "slug": "unittests", "label": "UnitTests", "repo": "CodeReviews.Console.UnitTests" },
+    { "slug": "documentprocessor", "label": "DocumentProcessor", "repo": "CodeReviews.Console.DocumentProcessor" },
+    { "slug": "ecommerceapi", "label": "ECommerceAPI", "repo": "CodeReviews.Console.EcommerceApi" },
+    { "slug": "flashcards", "label": "Flashcards", "repo": "CodeReviews.Console.Flashcards" },
+    { "slug": "drinks", "label": "Drinks", "repo": "CodeReviews.Console.Drinks" },
+    { "slug": "codingtracker", "label": "CodingTracker", "repo": "CodeReviews.Console.CodingTracker" },
+    { "slug": "mathgame", "label": "MathGame", "repo": "CodeReviews.Console.MathGame" }
+  ],
+  "reviewed_org": "the-csharp-academy"
+}
